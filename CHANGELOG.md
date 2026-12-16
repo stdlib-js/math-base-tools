@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-04)
+## Unreleased (2026-12-16)
 
 <section class="features">
 
@@ -38,6 +38,12 @@ A total of 6 issues were closed in this release:
 
 <details>
 
+-   [`ad3b5f7`](https://github.com/stdlib-js/stdlib/commit/ad3b5f7aede02b68f622d3b1d35c4384189f38ea) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`f82b54b`](https://github.com/stdlib-js/stdlib/commit/f82b54b5e08de9cea9aaf6e6d179960bc583f3e9) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`3a627f0`](https://github.com/stdlib-js/stdlib/commit/3a627f07dba028f23fceabc48cbdda8cc1beca69) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`4f37391`](https://github.com/stdlib-js/stdlib/commit/4f37391df8570463bc64e4507b9998fda5f7c256) - **docs:** update use of format specifiers in examples [(#16734)](https://github.com/stdlib-js/stdlib/pull/16734) _(by Philipp Burckhardt)_
+-   [`5841449`](https://github.com/stdlib-js/stdlib/commit/584144928656b13d21569cc4df389b07189366db) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`2a44431`](https://github.com/stdlib-js/stdlib/commit/2a444319de0629ad92a4a06e7e59b930379b8a53) - **style:** add missing whitespace [(#16531)](https://github.com/stdlib-js/stdlib/pull/16531) _(by Philipp Burckhardt)_
 -   [`cc3652e`](https://github.com/stdlib-js/stdlib/commit/cc3652e1c805138e4355ae5c2195b846d1ba013c) - **test:** migrate `math/base/tools/sum-series` to ULP-based assertions [(#16218)](https://github.com/stdlib-js/stdlib/pull/16218) _(by Athan Reines)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`bc6f5d0`](https://github.com/stdlib-js/stdlib/commit/bc6f5d02d61f4885202f3421952d90bd4eb2730d) - **test:** migrate `math/base/tools/continued-fraction` to ULP-based assertions [(#15573)](https://github.com/stdlib-js/stdlib/pull/15573) _(by Philipp Burckhardt, Athan Reines)_
